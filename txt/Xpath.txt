@@ -1,0 +1,58 @@
+ contain with attribute
+
+//input[contains(@id,'user')]
+
+
+
+or operator
+
+//input[@id='username' or @name='username']
+
+
+and operator
+
+//input[@id='username' and @type='text']
+
+
+Starts-With
+
+//input[starts-with(@id,'user')]
+
+Position
+
+(//input[@type='text'])[position()=2]
+
+
+normalize space
+
+//a[normalize-space(text())='Terms & Conditions']
+
+
+self
+
+//input[@id='username']/self::input
+
+Descendant
+
+//form[@id='register_form']/descendant::input
+
+child
+//td[@class='reg_input']/child::input[@id='username']
+
+
+parent
+//input[@id='username']/parent::td
+
+
+ancestoe
+
+//input[@id='Submit']/ancestor::form
+
+Preceding-Sibling
+//input[@id='re_password']/preceding-sibling::input
+
+Following-Sibling
+
+//input[@id='password']/following-sibling::input
+
+
